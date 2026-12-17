@@ -73,7 +73,7 @@ modal?.addEventListener('click', (e) => {
 // Lightbox for portraits
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightboxImg');
-document.querySelectorAll('.photo-card img, .portrait-wrap img').forEach((img) => {
+document.querySelectorAll('.photo-card img, .portrait-wrap img, .jui-shot img').forEach((img) => {
   img.addEventListener('click', () => {
     if (!lightbox || !lightboxImg) return;
     lightboxImg.src = img.src;
