@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>John Edcee Canizares — SMM &amp; AI Automation Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 16% 12%, #3a2618 0%, #16181e 48%, #0c0f16 100%);
+      color: #f5f7fa;
+      font-size: 10.2px;
+      line-height: 1.35;
+      width: 8.5in;
+      margin: 0 auto;
+      padding: 0.28in 0.36in;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .header-card {
+      background: rgba(255, 255, 255, 0.065);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 12px 15px;
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 9px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+    .avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: center top;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 122, 47, 0.16);
+      color: #ffb487;
+      border: 1px solid rgba(255, 122, 47, 0.35);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    h1 {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: rgba(235, 238, 245, 0.85);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 10.5px;
+      color: rgba(235, 238, 245, 0.72);
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+    .kpi {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-left: 3px solid #7dd3fc;
+      border-radius: 10px;
+      padding: 6px 9px;
+    }
+    .kpi:nth-child(2) { border-left-color: #34d399; }
+    .kpi:nth-child(3) { border-left-color: #fbbf24; }
+    .kpi:nth-child(4) { border-left-color: #ff7a2f; }
+    .kpi-val { font-size: 14px; font-weight: 700; color: #ffffff; }
+    .kpi-lbl { font-size: 9px; color: rgba(235, 238, 245, 0.65); }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 9px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+    .sec-tag {
+      font-size: 9px;
+      font-weight: 700;
+      color: #ffb487;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+    }
+    h2 {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+    }
+    .role { margin-bottom: 8px; }
+    .role:last-child { margin-bottom: 0; }
+    .role-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .role-title { font-size: 11.2px; font-weight: 700; color: #ffffff; }
+    .role-date { font-size: 9.5px; color: #ffb487; font-weight: 600; white-space: nowrap; }
+    .role-org { font-size: 10px; color: rgba(235, 238, 245, 0.72); margin-bottom: 3px; }
+    ul.bullets { list-style: none; display: grid; gap: 2.5px; }
+    ul.bullets li {
+      padding-left: 11px;
+      position: relative;
+      font-size: 10px;
+      color: rgba(235, 238, 245, 0.8);
+    }
+    ul.bullets li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #ff7a2f;
+    }
+    .pill-wrap { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+    .pill {
+      font-size: 9.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f5f7fa;
+    }
+    .pill.ok { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.32); }
+    .pill.accent { background: rgba(255, 122, 47, 0.15); color: #ffb487; border-color: rgba(255, 122, 47, 0.32); }
+    .build-item { margin-bottom: 7px; }
+    .build-item:last-child { margin-bottom: 0; }
+    .build-title { font-size: 11px; font-weight: 700; color: #ffffff; }
+    .build-desc { font-size: 10.2px; color: rgba(235, 238, 245, 0.72); }
+  </style>
+</head>
+<body>
+  <header class="header-card">
+    <img class="avatar" src="jc-profile-picture.jpg" alt="John Edcee Canizares" />
+    <div>
+      <span class="badge">Available Immediately · Remote Full-Time / Contract</span>
+      <h1>John Edcee "JC" Cañizares</h1>
+      <div class="subtitle">Social Media Manager &amp; AI Workflow Automation Specialist</div>
+      <div class="contact-row">
+        <span>📍 Urdaneta City, Pangasinan, PH</span>
+        <span>📧 jceecanizares@gmail.com</span>
+        <span>📱 +63 919 368 2062</span>
+        <span>🌐 English &amp; Tagalog</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="kpi-strip">
+    <div class="kpi"><div class="kpi-val">6+</div><div class="kpi-lbl">Live n8n Cloud Workflows</div></div>
+    <div class="kpi"><div class="kpi-val">24/7</div><div class="kpi-lbl">Cloud Intake &amp; Follow-Ups</div></div>
+    <div class="kpi"><div class="kpi-val">4+</div><div class="kpi-lbl">Active Social Channels</div></div>
+    <div class="kpi"><div class="kpi-val">150+</div><div class="kpi-lbl">CRM Records Synced</div></div>
+  </section>
+
+  <main class="layout">
+    <!-- LEFT COLUMN -->
+    <div>
+      <section class="card">
+        <div class="sec-tag">01 // Profile</div>
+        <h2>Executive Summary</h2>
+        <p style="font-size:10.8px;color:rgba(235,238,245,0.82);">
+          Results-driven <strong>Social Media Manager &amp; AI Workflow Automation Specialist</strong> combining high-retention short-form content production (Facebook, Instagram, TikTok, YouTube Shorts) with end-to-end <strong>n8n, Google Apps Script, and Python</strong> automation. Proven track record of cutting manual admin hours, building 24/7 lead capture &amp; follow-up engines, and scaling multi-platform digital campaigns.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="sec-tag">02 // Experience</div>
+        <h2>Work Experience</h2>
+
+        <div class="role">
+          <div class="role-head">
+            <span class="role-title">IT, Social Media &amp; AI Automation Specialist</span>
+            <span class="role-date">Apr 2026 – Present</span>
+          </div>
+          <div class="role-org">North Forbes Realty &amp; Deca Homes Urdaneta Desk · Remote / Pangasinan</div>
+          <ul class="bullets">
+            <li>Built 24/7 Google Apps Script &amp; n8n lead-intake pipelines with automated 3-day cooldown emailers, 9 AM digests, and 6 PM EOD Telegram reports.</li>
+            <li>Managed multi-platform social content &amp; Reels/Shorts campaigns across Facebook, Instagram, TikTok, and YouTube, including hooks, captions, and Messenger lead funnels.</li>
+            <li>Developed mobile-first HTML intake portals (GitHub Pages) syncing 150+ client records cleanly across SQLite, Google Sheets, and Google Drive.</li>
+            <li>Automated browser &amp; CRM workflows using Python + Playwright, cutting manual data entry and follow-up turnaround time by 80%+.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <span class="role-title">Creative Director &amp; Content Producer</span>
+            <span class="role-date">2025 – Present</span>
+          </div>
+          <div class="role-org">Independent AI Media Channels (4+ Active Brands) · Remote</div>
+          <ul class="bullets">
+            <li>Produced high-retention 9:16 vertical video pipelines (CapCut, Google Flow/Veo, Gemini) with strict pacing, voiceover sync, and platform-native packaging.</li>
+            <li>Standardized repeatable prompt-to-publish workflows, thumbnail systems, and SEO-optimized captions across 4 active social channels.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card" style="margin-bottom:0;">
+        <div class="sec-tag">03 // Proof of Work</div>
+        <h2>Featured Automation &amp; SMM Systems</h2>
+        <div class="build-item">
+          <div class="build-title">6 Production n8n Cloud Workflows (Live Tested 200 OK)</div>
+          <div class="build-desc">AI Support &amp; Appointment Setter, AI Invoice Tracker, AI Influencer Content Engine, AI Resume Screener, E-Commerce Cart Recovery, and AI Lead Qualification Router.</div>
+        </div>
+        <div class="build-item">
+          <div class="build-title">24/7 Cloud Lead Intake &amp; Auto-Follow-Up Engine</div>
+          <div class="build-desc">Zero-cost Google Apps Script Web App (`doPost`) + Gmail auto-responder + Telegram bot notifications.</div>
+        </div>
+      </section>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div>
+      <section class="card">
+        <div class="sec-tag">04 // Core Stack</div>
+        <h2>SMM &amp; Automation Skills</h2>
+        <div class="pill-wrap" style="margin-bottom:8px;">
+          <span class="pill accent">n8n Cloud</span>
+          <span class="pill accent">REST Webhooks</span>
+          <span class="pill accent">Google Apps Script</span>
+          <span class="pill ok">Social Media Mgmt</span>
+          <span class="pill ok">Reels / Shorts (9:16)</span>
+          <span class="pill ok">Copywriting &amp; Hooks</span>
+          <span class="pill">Python &amp; Playwright</span>
+          <span class="pill">HTML / CSS / JS</span>
+          <span class="pill">SQLite &amp; Sheets CRM</span>
+          <span class="pill">CapCut / Flow / Veo</span>
+          <span class="pill">Telegram / Slack Bots</span>
+          <span class="pill">Messenger Funnels</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="sec-tag">05 // Platforms</div>
+        <h2>Channels &amp; Tools</h2>
+        <ul class="bullets">
+          <li><strong>Social:</strong> Facebook, Instagram, TikTok, YouTube Shorts, Meta Business Suite</li>
+          <li><strong>Automation:</strong> n8n, Google Apps Script, GitHub Pages, JSON/REST APIs, Docker (Learning)</li>
+          <li><strong>Creative:</strong> CapCut, Google Gemini / Nano Banana Pro, Google Flow / Veo, ElevenLabs</li>
+          <li><strong>Ops &amp; Admin:</strong> Google Workspace, SQLite, Executive PDF Reporting, SOP Documentation</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="sec-tag">06 // Continuous Growth</div>
+        <h2>Currently Leveling Up</h2>
+        <ul class="bullets">
+          <li><strong>Docker &amp; Cloud Microservices:</strong> Containerizing Python webhook workers for Render/VPS.</li>
+          <li><strong>AST Codebase Mapping (Graphify):</strong> Fast repository navigation &amp; debugging.</li>
+          <li><strong>Spec-Driven &amp; Test-First QA:</strong> Automated unit testing before deployment.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-bottom:0;">
+        <div class="sec-tag">07 // Availability</div>
+        <h2>Work Setup</h2>
+        <ul class="bullets">
+          <li><strong>Schedule:</strong> Full-Time / Contract (Flexible US, AU, or PH hours)</li>
+          <li><strong>Workstation:</strong> Dedicated laptop, external peripherals, high-speed fiber + backup internet</li>
+          <li><strong>Start Date:</strong> Immediate</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
