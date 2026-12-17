@@ -380,9 +380,37 @@ body {
   .kpi-grid, .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
 }
 
+.print-video-grid { display: none; }
+
 @media print {
   @page { size: letter; margin: 0.28in; }
   .topbar, .tabs, .click-hint, .video-grid, [data-section="gallery"], .lightbox, .modal-backdrop, .toast { display: none !important; }
+  .print-video-grid { display: grid !important; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+  .print-video-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    text-decoration: none;
+    color: var(--text-main);
+    break-inside: avoid;
+  }
+  .print-video-card strong { display: block; font-size: 11.5px; color: #fff; }
+  .print-video-card span { font-size: 10px; color: var(--text-muted); }
+  .print-play-pill {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 122, 47, 0.18);
+    color: #ffb487;
+    border: 1px solid rgba(255, 122, 47, 0.35);
+    white-space: nowrap;
+  }
   body {
     background: radial-gradient(circle at 16% 12%, #3a2618 0%, #16181e 48%, #0c0f16 100%) !important;
     color: var(--text-main) !important;
