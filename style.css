@@ -381,17 +381,19 @@ body {
 }
 
 @media print {
+  @page { size: letter; margin: 0.28in; }
   .topbar, .tabs, .click-hint, .video-grid, [data-section="gallery"], .lightbox, .modal-backdrop, .toast { display: none !important; }
-  body { background: #fff !important; color: #0f172a !important; }
+  body {
+    background: radial-gradient(circle at 16% 12%, #3a2618 0%, #16181e 48%, #0c0f16 100%) !important;
+    color: var(--text-main) !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
   .hero, .section-card, .item-card, .kpi, .jui-shot, .photo-card {
-    background: #fff !important;
-    color: #0f172a !important;
-    border-color: #cbd5e1 !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border-color: rgba(255, 255, 255, 0.14) !important;
     box-shadow: none !important;
     break-inside: avoid;
   }
-  .hero h1, .section-head h2, .item-card h3, .kpi-val, .jui-shot-cap, .photo-meta { color: #0f172a !important; }
-  .hero-sub, .item-card p, .meta-row, .kpi-label { color: #475569 !important; }
-  .pill, .hero-badge { background: #f1f5f9 !important; color: #0f172a !important; border-color: #cbd5e1 !important; }
   .section-card.hidden { display: block !important; }
 }
