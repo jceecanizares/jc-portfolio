@@ -26,6 +26,7 @@
       <span>JC Cañizares — Operations &amp; Automation OS</span>
     </div>
     <div class="topbar-actions">
+      <a class="btn" href="resume.html" style="text-decoration:none;display:inline-flex;align-items:center;">1-Page Resume ↗</a>
       <button class="btn" id="btnCopyPitch">Copy 1-Min Intro</button>
       <button class="btn btn-primary" id="btnPrint">Save / Print PDF</button>
     </div>
@@ -45,10 +46,10 @@
           <strong>AI Workflow Automation, Operations &amp; Digital Marketing Specialist</strong> — I turn repetitive manual admin, lead tracking, and content workflows into reliable 24/7 automated systems.
         </p>
         <div class="meta-row">
-          <span>📍 Urdaneta City, Pangasinan, PH</span>
-          <span>📧 jceecanizares@gmail.com</span>
-          <span>📱 +63 919 368 2062</span>
-          <span>🌐 English &amp; Tagalog</span>
+          <span class="meta-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-11.5a7 7 0 1 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Urdaneta City, Pangasinan, PH</span>
+          <span class="meta-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> jceecanizares@gmail.com</span>
+          <span class="meta-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg> +63 919 368 2062</span>
+          <span class="meta-item"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> English &amp; Tagalog</span>
         </div>
         <div class="kpi-grid">
           <div class="kpi" data-detail-tag="n8n Cloud" data-detail-title="6+ Live n8n Workflows" data-detail-desc="Production-tested AI & business automation workflows running with webhook triggers and Telegram/Sheets integration." data-detail-points="AI Support & Appointment Setter (200 OK)|AI Invoice & Expense Tracker (200 OK)|AI Influencer Content Engine (200 OK)|AI Resume Screener & HR Router (200 OK)|E-Commerce Cart Recovery & AI Lead Router">
@@ -74,6 +75,7 @@
     <!-- FILTER TABS -->
     <nav class="tabs" aria-label="Portfolio Filter">
       <button class="tab-btn active" data-tab="all">All Dashboard</button>
+      <button class="tab-btn" data-tab="live-lab">Interactive Lab</button>
       <button class="tab-btn" data-tab="what-i-do">What I Do</button>
       <button class="tab-btn" data-tab="accomplishments">Accomplishments</button>
       <button class="tab-btn" data-tab="learned">What I Learned</button>
@@ -82,6 +84,48 @@
       <button class="tab-btn" data-tab="media-showcase">AI Media &amp; Ads</button>
       <button class="tab-btn" data-tab="gallery">Executive Presence</button>
     </nav>
+
+    <!-- 00: LIVE INTERACTIVE AUTOMATION LAB -->
+    <section class="section-card" data-section="live-lab">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">00 // Interactive Proof of Work</div>
+          <h2>Test My Automation Impact &amp; Live Pipelines</h2>
+        </div>
+        <span class="click-hint">Adjust sliders or inspect workflows live</span>
+      </div>
+      <div class="lab-grid">
+        <div class="lab-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong style="font-size:13.5px;">Client ROI &amp; Credit-Bypass Simulator</strong>
+            <span class="pill live">Zero-Server-Fee Model</span>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><span>Weekly Manual Admin / Leads / Editing Hours</span><strong id="roiHoursVal">15 hrs/wk</strong></div>
+            <input id="roiHours" class="range-slider" type="range" min="4" max="40" value="15" />
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><span>Team Blended Hourly Cost (USD)</span><strong id="roiRateVal">$15/hr</strong></div>
+            <input id="roiRate" class="range-slider" type="range" min="5" max="50" value="15" />
+          </div>
+          <div class="roi-kpis">
+            <div class="roi-stat"><div class="roi-stat-val" id="roiMonthlyHrs">52 hrs</div><div class="roi-stat-lbl">Reclaimed / Month</div></div>
+            <div class="roi-stat"><div class="roi-stat-val" id="roiAnnualUsd">$9,360</div><div class="roi-stat-lbl">Annual Value Saved</div></div>
+            <div class="roi-stat"><div class="roi-stat-val">$0/mo</div><div class="roi-stat-lbl">Apps Script Hosting</div></div>
+          </div>
+        </div>
+        <div class="lab-panel">
+          <strong style="font-size:13.5px;">Production System Architecture Explorer</strong>
+          <div class="pipe-tabs" id="pipeTabs">
+            <button class="pipe-tab active" data-pipe="intake" type="button">24/7 Intake Engine</button>
+            <button class="pipe-tab" data-pipe="video" type="button">Remotion + Katana</button>
+            <button class="pipe-tab" data-pipe="poster" type="button">3-Layer Poster Factory</button>
+            <button class="pipe-tab" data-pipe="n8n" type="button">n8n Cloud Bots</button>
+          </div>
+          <div class="pipe-flow" id="pipeFlow"></div>
+        </div>
+      </div>
+    </section>
 
     <!-- 01: WHAT I DO -->
     <section class="section-card" data-section="what-i-do">
@@ -408,7 +452,7 @@
   </div>
 
   <div class="lightbox hidden" id="lightbox">
-    <img id="lightboxImg" src="" alt="Preview" />
+    <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Preview" />
   </div>
   <div class="toast" id="toast">Copied!</div>
   <script src="app.js"></script>
