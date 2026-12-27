@@ -581,3 +581,110 @@ body {
   white-space: nowrap;
 }
 .offer-cta:hover { filter: brightness(1.08); }
+
+/* Dual-Brand Showcase: Light Editorial (Forest Lake Daylight Sanctuary) + Dark Luxury (Deca) */
+.dual-brand-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media (max-width: 900px) { .dual-brand-grid { grid-template-columns: 1fr; } }
+
+.brand-panel-light {
+  background: linear-gradient(155deg, #f7f8f5 0%, #eef2ec 100%);
+  color: #093523;
+  border: 1px solid rgba(201, 164, 76, 0.55);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+.brand-panel-light .brand-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f7f8f5;
+  background: #0e4b32;
+  border: 1px solid #c9a44c;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.brand-panel-light h3 { margin: 0 0 6px; color: #093523; font-size: 1.05rem; }
+.brand-panel-light p { margin: 0 0 12px; color: #284b3c; font-size: 0.85rem; line-height: 1.48; }
+
+.brand-panel-dark {
+  background: linear-gradient(155deg, #121315 0%, #191b1f 100%);
+  color: #f8fafc;
+  border: 1px solid rgba(216, 178, 94, 0.45);
+  border-radius: 16px;
+  padding: 18px;
+}
+.brand-panel-dark .brand-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f8fafc;
+  background: #121315;
+  border: 1px solid #d8b25e;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.brand-panel-dark h3 { margin: 0 0 6px; color: #f8fafc; font-size: 1.05rem; }
+.brand-panel-dark p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.85rem; line-height: 1.48; }
+
+.fl-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.fl-gallery-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 164, 76, 0.42);
+  cursor: zoom-in;
+  display: block;
+}
+.deca-poster-preview {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  background: #121315;
+  border-radius: 10px;
+  border: 1px solid rgba(216, 178, 94, 0.42);
+  cursor: zoom-in;
+  display: block;
+}
+.live-sites-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+@media (max-width: 768px) { .live-sites-row { grid-template-columns: 1fr; } }
+.site-link-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(15, 23, 35, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  text-decoration: none;
+  color: #f8fafc;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.site-link-card:hover { border-color: #d8b25e; transform: translateY(-2px); }
+.site-link-card strong { font-size: 0.92rem; color: #f8fafc; }
+.site-link-card span { font-size: 0.8rem; color: #94a3b8; }
+
